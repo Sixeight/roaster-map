@@ -1,6 +1,6 @@
 {
   "title": "通販で買ったコーヒー豆のお店マップ",
-  "updated": "2026-11-26",
+  "updated": "2026-12-11",
   "shops": [
     {
       "id": "baristart",
@@ -1704,6 +1704,26 @@
           "date": "2024-02-04",
           "beans": [
             "Panama Bernardina Lot. 23 Catuai Extended 90g"
+          ],
+          "source": "メール"
+        }
+      ],
+      "memo": "焙煎所の所在地が公式サイト・特商法表記から確認できないため、地図には置かずオンラインに分類しています。"
+    },
+    {
+      "id": "barba",
+      "name": "BARBA COFFEE&ROASTER",
+      "area": "online",
+      "prefecture": "",
+      "city": "",
+      "lat": null,
+      "lng": null,
+      "url": "https://barbacoffee.base.shop/",
+      "purchases": [
+        {
+          "date": "2026-12-11",
+          "beans": [
+            "エチオピア ゲイシャジャスミン 200g"
           ],
           "source": "メール"
         }
