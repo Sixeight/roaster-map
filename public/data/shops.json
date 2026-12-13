@@ -1,6 +1,6 @@
 {
   "title": "通販で買ったコーヒー豆のお店マップ",
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "shops": [
     {
       "id": "baristart",
@@ -1770,6 +1770,24 @@
         }
       ],
       "memo": "ロンドンの焙煎所から取り寄せた海外通販です。"
+    },
+    {
+      "id": "bluebeans",
+      "name": "Blue Beans Roastery",
+      "prefecture": "鹿児島県",
+      "city": "鹿児島市",
+      "lat": 31.606,
+      "lng": 130.561,
+      "url": "https://bluebeansroastery.stores.jp/",
+      "purchases": [
+        {
+          "date": "2026-12-13",
+          "beans": [
+            "エチオピア モルケ ナチュラル G1 100g"
+          ],
+          "source": "メール"
+        }
+      ]
     }
   ]
 }
